@@ -12,6 +12,9 @@ This plugin adds the ability to use GPT3 with Godot 3/4!
 * Click OK
 * You can use Godot GPT now!
 
+## Compatibility
+This addon currently requires Godot 4. If you are using Godot 3.5.x and see the `GPTIntegration.gd` load error, use Godot 4.x.
+
 ## Features
 ### Summary
 The summary feature will comment your code simply 
